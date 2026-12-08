@@ -155,6 +155,6 @@ The API follows **Richardson Maturity Model Level 2** because it uses resource-b
 - Environment variables are stored in `.env`, which must not be committed to GitHub.
 
 ## Author
-Student Name: Daksh Chovatiya  
+Student Name: DAKSH CHOVATIYA  
 Roll Number: 24DIT012  
 Course: ITUE301
